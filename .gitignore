@@ -1,0 +1,19 @@
+# Secrets and the brief (it contains the access token)
+.env
+Technical_Take_Home.md
+
+# Warehouse query results: not to be kept or shared
+cache/
+*.pkl
+
+# Dev-only helpers and the stale dashboard export
+src/peek.py
+src/explain.py
+src/export_dashboard.py
+src/export_eda.py
+output/dashboard/
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
